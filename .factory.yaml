@@ -1,0 +1,8 @@
+enabled: true
+base_branch: main
+runner_image: runner-node:22
+commands:
+  install: npm ci
+  test: npm test
+autonomy:
+  level: L0
